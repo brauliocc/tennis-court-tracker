@@ -1,12 +1,42 @@
 {
-  "fetchedAt": "2026-12-05T06:47:12.847Z",
+  "fetchedAt": "2026-12-05T16:10:56.118Z",
   "courtsFetchedAt": {
-    "presidio": "2026-12-05T06:47:13.126Z",
-    "ggp": "2026-12-05T06:47:13.455Z",
-    "menlo": "2026-12-05T06:47:15.302Z"
+    "presidio": "2026-12-05T16:10:56.344Z",
+    "ggp": "2026-12-05T16:10:56.644Z",
+    "menlo": "2026-12-05T16:10:58.370Z"
   },
   "days": {
     "2026-12-05": {
+      "presidio": [],
+      "ggp": [
+        {
+          "startH": 7,
+          "endH": 8,
+          "label": "Golden Gate Park"
+        },
+        {
+          "startH": 16,
+          "endH": 17,
+          "label": "Golden Gate Park"
+        },
+        {
+          "startH": 19,
+          "endH": 20,
+          "label": "Golden Gate Park"
+        },
+        {
+          "startH": 20,
+          "endH": 21,
+          "label": "Golden Gate Park"
+        },
+        {
+          "startH": 21,
+          "endH": 22,
+          "label": "Golden Gate Park"
+        }
+      ]
+    },
+    "2026-12-06": {
       "presidio": [],
       "ggp": [
         {
@@ -20,33 +50,8 @@
           "label": "Golden Gate Park"
         },
         {
-          "startH": 16,
-          "endH": 17,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 18,
-          "endH": 19,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 19,
-          "endH": 20,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 20,
-          "endH": 21,
-          "label": "Golden Gate Park"
-        }
-      ]
-    },
-    "2026-12-06": {
-      "presidio": [],
-      "ggp": [
-        {
-          "startH": 7,
-          "endH": 8,
+          "startH": 11,
+          "endH": 12,
           "label": "Golden Gate Park"
         }
       ]
@@ -334,16 +339,6 @@
         {
           "startH": 7.5,
           "endH": 9,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 9,
-          "endH": 10.5,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 10.5,
-          "endH": 12,
           "label": "Presidio Court 3"
         },
         {
