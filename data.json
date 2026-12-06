@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-06T12:59:53.595Z",
+  "fetchedAt": "2026-12-06T21:13:06.015Z",
   "courtsFetchedAt": {
-    "presidio": "2026-12-06T12:59:54.070Z",
-    "ggp": "2026-12-06T12:59:54.298Z",
-    "menlo": "2026-12-06T12:59:56.137Z"
+    "presidio": "2026-12-06T21:13:06.350Z",
+    "ggp": "2026-12-06T21:13:06.601Z",
+    "menlo": "2026-12-06T21:13:08.203Z"
   },
   "days": {
     "2026-12-06": {
@@ -15,23 +15,23 @@
           "label": "Golden Gate Park"
         },
         {
-          "startH": 8,
-          "endH": 9,
+          "startH": 18,
+          "endH": 19,
           "label": "Golden Gate Park"
         },
         {
-          "startH": 10,
-          "endH": 11,
+          "startH": 19,
+          "endH": 20,
           "label": "Golden Gate Park"
         },
         {
-          "startH": 12,
-          "endH": 13,
+          "startH": 20,
+          "endH": 21,
           "label": "Golden Gate Park"
         },
         {
-          "startH": 13,
-          "endH": 14,
+          "startH": 21,
+          "endH": 22,
           "label": "Golden Gate Park"
         }
       ]
@@ -159,11 +159,6 @@
         {
           "startH": 15,
           "endH": 16,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 20,
-          "endH": 21,
           "label": "Golden Gate Park"
         }
       ]
@@ -322,11 +317,6 @@
           "label": "Presidio Court 3"
         },
         {
-          "startH": 15,
-          "endH": 16.5,
-          "label": "Presidio Court 3"
-        },
-        {
           "startH": 16.5,
           "endH": 18,
           "label": "Presidio Court 3"
@@ -398,31 +388,6 @@
           "label": "Presidio Court 3"
         },
         {
-          "startH": 9,
-          "endH": 10.5,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 10.5,
-          "endH": 12,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 12,
-          "endH": 13.5,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 13.5,
-          "endH": 15,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 15,
-          "endH": 16.5,
-          "label": "Presidio Court 3"
-        },
-        {
           "startH": 16.5,
           "endH": 18,
           "label": "Presidio Court 3"
@@ -457,16 +422,6 @@
         {
           "startH": 7,
           "endH": 8,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 14,
-          "endH": 15,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 17,
-          "endH": 18,
           "label": "Golden Gate Park"
         },
         {
