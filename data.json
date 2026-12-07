@@ -1,19 +1,14 @@
 {
-  "fetchedAt": "2026-12-07T03:06:10.750Z",
+  "fetchedAt": "2026-12-07T14:51:36.056Z",
   "courtsFetchedAt": {
-    "presidio": "2026-12-07T03:06:11.213Z",
-    "ggp": "2026-12-07T03:06:11.461Z",
-    "menlo": "2026-12-07T03:06:12.830Z"
+    "presidio": "2026-12-07T14:51:36.291Z",
+    "ggp": "2026-12-07T14:51:36.584Z",
+    "menlo": "2026-12-07T14:51:37.740Z"
   },
   "days": {
     "2026-12-07": {},
     "2026-12-08": {
       "presidio": [
-        {
-          "startH": 7.5,
-          "endH": 9,
-          "label": "Presidio Court 1"
-        },
         {
           "startH": 7.5,
           "endH": 9,
@@ -37,11 +32,6 @@
         {
           "startH": 13.5,
           "endH": 15,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 15,
-          "endH": 16.5,
           "label": "Presidio Court 3"
         },
         {
@@ -181,11 +171,6 @@
         {
           "startH": 7.5,
           "endH": 9,
-          "label": "Presidio Court 4"
-        },
-        {
-          "startH": 9,
-          "endH": 10.5,
           "label": "Presidio Court 4"
         },
         {
