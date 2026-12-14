@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-14T04:12:24.766Z",
+  "fetchedAt": "2026-12-14T22:05:08.121Z",
   "courtsFetchedAt": {
-    "presidio": "2026-12-14T04:12:24.988Z",
-    "ggp": "2026-12-14T04:12:25.224Z",
-    "menlo": "2026-12-14T04:12:26.166Z"
+    "presidio": "2026-12-14T22:05:08.416Z",
+    "ggp": "2026-12-14T22:05:08.686Z",
+    "menlo": "2026-12-14T22:05:09.991Z"
   },
   "days": {
     "2026-12-14": {},
@@ -77,11 +77,6 @@
       ],
       "ggp": [
         {
-          "startH": 9,
-          "endH": 10,
-          "label": "Golden Gate Park"
-        },
-        {
           "startH": 10,
           "endH": 11,
           "label": "Golden Gate Park"
@@ -99,11 +94,6 @@
         {
           "startH": 13,
           "endH": 14,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 14,
-          "endH": 15,
           "label": "Golden Gate Park"
         },
         {
@@ -146,16 +136,6 @@
         {
           "startH": 12,
           "endH": 13.5,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 15,
-          "endH": 16.5,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 16.5,
-          "endH": 18,
           "label": "Presidio Court 3"
         },
         {
@@ -244,16 +224,16 @@
         {
           "startH": 7.5,
           "endH": 9,
-          "label": "Presidio Court 1"
-        },
-        {
-          "startH": 7.5,
-          "endH": 9,
           "label": "Presidio Court 2"
         },
         {
           "startH": 7.5,
           "endH": 9,
+          "label": "Presidio Court 3"
+        },
+        {
+          "startH": 9,
+          "endH": 10.5,
           "label": "Presidio Court 3"
         },
         {
@@ -289,13 +269,38 @@
           "label": "Golden Gate Park"
         },
         {
-          "startH": 8,
-          "endH": 9,
+          "startH": 9,
+          "endH": 10,
           "label": "Golden Gate Park"
         },
         {
           "startH": 10,
           "endH": 11,
+          "label": "Golden Gate Park"
+        },
+        {
+          "startH": 11,
+          "endH": 12,
+          "label": "Golden Gate Park"
+        },
+        {
+          "startH": 12,
+          "endH": 13,
+          "label": "Golden Gate Park"
+        },
+        {
+          "startH": 13,
+          "endH": 14,
+          "label": "Golden Gate Park"
+        },
+        {
+          "startH": 14,
+          "endH": 15,
+          "label": "Golden Gate Park"
+        },
+        {
+          "startH": 15,
+          "endH": 16,
           "label": "Golden Gate Park"
         },
         {
@@ -392,11 +397,6 @@
         {
           "startH": 8,
           "endH": 9,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 9,
-          "endH": 10,
           "label": "Golden Gate Park"
         },
         {
