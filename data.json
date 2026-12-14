@@ -1,46 +1,11 @@
 {
-  "fetchedAt": "2026-12-13T12:25:15.039Z",
+  "fetchedAt": "2026-12-14T04:12:24.766Z",
   "courtsFetchedAt": {
-    "presidio": "2026-12-13T12:25:15.452Z",
-    "ggp": "2026-12-13T12:25:15.687Z",
-    "menlo": "2026-12-13T12:25:17.843Z"
+    "presidio": "2026-12-14T04:12:24.988Z",
+    "ggp": "2026-12-14T04:12:25.224Z",
+    "menlo": "2026-12-14T04:12:26.166Z"
   },
   "days": {
-    "2026-12-13": {
-      "presidio": [],
-      "ggp": [
-        {
-          "startH": 7,
-          "endH": 8,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 13,
-          "endH": 14,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 14,
-          "endH": 15,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 19,
-          "endH": 20,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 20,
-          "endH": 21,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 21,
-          "endH": 22,
-          "label": "Golden Gate Park"
-        }
-      ]
-    },
     "2026-12-14": {},
     "2026-12-15": {
       "presidio": [
@@ -57,11 +22,6 @@
         {
           "startH": 7.5,
           "endH": 9,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 10.5,
-          "endH": 12,
           "label": "Presidio Court 3"
         },
         {
@@ -90,6 +50,11 @@
           "label": "Presidio Court 4"
         },
         {
+          "startH": 10.5,
+          "endH": 12,
+          "label": "Presidio Court 4"
+        },
+        {
           "startH": 12,
           "endH": 13.5,
           "label": "Presidio Court 4"
@@ -111,11 +76,6 @@
         }
       ],
       "ggp": [
-        {
-          "startH": 7,
-          "endH": 8,
-          "label": "Golden Gate Park"
-        },
         {
           "startH": 9,
           "endH": 10,
@@ -297,16 +257,6 @@
           "label": "Presidio Court 3"
         },
         {
-          "startH": 13.5,
-          "endH": 15,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 15,
-          "endH": 16.5,
-          "label": "Presidio Court 3"
-        },
-        {
           "startH": 16.5,
           "endH": 18,
           "label": "Presidio Court 3"
@@ -344,18 +294,8 @@
           "label": "Golden Gate Park"
         },
         {
-          "startH": 9,
-          "endH": 10,
-          "label": "Golden Gate Park"
-        },
-        {
           "startH": 10,
           "endH": 11,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 15,
-          "endH": 16,
           "label": "Golden Gate Park"
         },
         {
@@ -408,28 +348,8 @@
           "label": "Presidio Court 3"
         },
         {
-          "startH": 9,
-          "endH": 10.5,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 10.5,
-          "endH": 12,
-          "label": "Presidio Court 3"
-        },
-        {
           "startH": 12,
           "endH": 13.5,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 13.5,
-          "endH": 15,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 15,
-          "endH": 16.5,
           "label": "Presidio Court 3"
         },
         {
@@ -480,28 +400,8 @@
           "label": "Golden Gate Park"
         },
         {
-          "startH": 10,
-          "endH": 11,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 11,
-          "endH": 12,
-          "label": "Golden Gate Park"
-        },
-        {
           "startH": 13,
           "endH": 14,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 14,
-          "endH": 15,
-          "label": "Golden Gate Park"
-        },
-        {
-          "startH": 15,
-          "endH": 16,
           "label": "Golden Gate Park"
         },
         {
@@ -535,6 +435,7 @@
           "label": "Golden Gate Park"
         }
       ]
-    }
+    },
+    "2026-12-21": {}
   }
 }
