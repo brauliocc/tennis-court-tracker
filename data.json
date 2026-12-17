@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-17T06:57:11.621Z",
+  "fetchedAt": "2026-12-17T14:07:51.858Z",
   "courtsFetchedAt": {
-    "presidio": "2026-12-17T06:57:12.070Z",
-    "ggp": "2026-12-17T06:57:12.310Z",
-    "menlo": "2026-12-17T06:57:13.735Z"
+    "presidio": "2026-12-17T14:07:52.060Z",
+    "ggp": "2026-12-17T14:07:52.559Z",
+    "menlo": "2026-12-17T14:07:53.580Z"
   },
   "days": {
     "2026-12-17": {
@@ -139,11 +139,6 @@
           "startH": 19,
           "endH": 20,
           "label": "Golden Gate Park"
-        },
-        {
-          "startH": 20,
-          "endH": 21,
-          "label": "Golden Gate Park"
         }
       ],
       "menlo": []
@@ -196,6 +191,11 @@
         {
           "startH": 14,
           "endH": 15,
+          "label": "Golden Gate Park"
+        },
+        {
+          "startH": 15,
+          "endH": 16,
           "label": "Golden Gate Park"
         },
         {
