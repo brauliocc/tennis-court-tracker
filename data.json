@@ -1,18 +1,13 @@
 {
-  "fetchedAt": "2026-12-20T04:13:12.415Z",
+  "fetchedAt": "2026-12-20T10:38:30.928Z",
   "courtsFetchedAt": {
-    "presidio": "2026-12-20T04:13:12.764Z",
-    "ggp": "2026-12-20T04:13:12.937Z",
-    "menlo": "2026-12-20T04:13:14.320Z"
+    "presidio": "2026-12-20T10:38:31.158Z",
+    "ggp": "2026-12-20T10:38:31.447Z",
+    "menlo": "2026-12-20T10:38:32.554Z"
   },
   "days": {
     "2026-12-20": {
       "presidio": [
-        {
-          "startH": 7.5,
-          "endH": 9,
-          "label": "Presidio Court 2"
-        },
         {
           "startH": 7.5,
           "endH": 9,
@@ -46,8 +41,23 @@
           "label": "Golden Gate Park"
         },
         {
+          "startH": 8,
+          "endH": 9,
+          "label": "Golden Gate Park"
+        },
+        {
+          "startH": 9,
+          "endH": 10,
+          "label": "Golden Gate Park"
+        },
+        {
           "startH": 10,
           "endH": 11,
+          "label": "Golden Gate Park"
+        },
+        {
+          "startH": 14,
+          "endH": 15,
           "label": "Golden Gate Park"
         },
         {
