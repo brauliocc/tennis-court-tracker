@@ -1,12 +1,11 @@
 {
-  "fetchedAt": "2026-12-28T15:53:36.997Z",
+  "fetchedAt": "2026-12-29T00:31:30.966Z",
   "courtsFetchedAt": {
-    "presidio": "2026-12-28T15:53:37.370Z",
-    "ggp": "2026-12-28T15:53:37.508Z",
-    "menlo": "2026-12-28T15:53:39.412Z"
+    "presidio": "2026-12-29T00:31:31.310Z",
+    "ggp": "2026-12-29T00:31:31.408Z",
+    "menlo": "2026-12-29T00:31:32.861Z"
   },
   "days": {
-    "2026-12-28": {},
     "2026-12-29": {
       "presidio": [
         {
@@ -322,6 +321,91 @@
       ],
       "ggp": []
     },
-    "2027-01-04": {}
+    "2027-01-04": {},
+    "2027-01-05": {
+      "presidio": [
+        {
+          "startH": 7.5,
+          "endH": 9,
+          "label": "Presidio Court 1"
+        },
+        {
+          "startH": 7.5,
+          "endH": 9,
+          "label": "Presidio Court 2"
+        },
+        {
+          "startH": 7.5,
+          "endH": 9,
+          "label": "Presidio Court 3"
+        },
+        {
+          "startH": 9,
+          "endH": 10.5,
+          "label": "Presidio Court 3"
+        },
+        {
+          "startH": 10.5,
+          "endH": 12,
+          "label": "Presidio Court 3"
+        },
+        {
+          "startH": 12,
+          "endH": 13.5,
+          "label": "Presidio Court 3"
+        },
+        {
+          "startH": 13.5,
+          "endH": 15,
+          "label": "Presidio Court 3"
+        },
+        {
+          "startH": 15,
+          "endH": 16.5,
+          "label": "Presidio Court 3"
+        },
+        {
+          "startH": 16.5,
+          "endH": 18,
+          "label": "Presidio Court 3"
+        },
+        {
+          "startH": 7.5,
+          "endH": 9,
+          "label": "Presidio Court 4"
+        },
+        {
+          "startH": 9,
+          "endH": 10.5,
+          "label": "Presidio Court 4"
+        },
+        {
+          "startH": 10.5,
+          "endH": 12,
+          "label": "Presidio Court 4"
+        },
+        {
+          "startH": 12,
+          "endH": 13.5,
+          "label": "Presidio Court 4"
+        },
+        {
+          "startH": 13.5,
+          "endH": 15,
+          "label": "Presidio Court 4"
+        },
+        {
+          "startH": 15,
+          "endH": 16.5,
+          "label": "Presidio Court 4"
+        },
+        {
+          "startH": 16.5,
+          "endH": 18,
+          "label": "Presidio Court 4"
+        }
+      ],
+      "ggp": []
+    }
   }
 }
