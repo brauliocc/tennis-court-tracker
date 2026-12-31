@@ -1,9 +1,8 @@
 {
-  "fetchedAt": "2026-12-31T16:05:31.165Z",
+  "fetchedAt": "2026-12-31T22:30:30.010Z",
   "courtsFetchedAt": {
-    "presidio": "2026-12-31T16:05:31.593Z",
-    "ggp": "2026-12-31T16:05:31.709Z",
-    "menlo": "2026-12-31T16:05:33.620Z"
+    "presidio": "2026-12-31T22:30:30.215Z",
+    "menlo": "2026-12-31T22:30:31.280Z"
   },
   "days": {
     "2026-12-31": {
@@ -84,7 +83,7 @@
           "label": "Presidio Court 4"
         }
       ],
-      "ggp": [],
+      "ggpError": "courtreserve HTTP 403",
       "menlo": []
     },
     "2027-01-01": {},
@@ -103,11 +102,6 @@
         {
           "startH": 7.5,
           "endH": 9,
-          "label": "Presidio Court 3"
-        },
-        {
-          "startH": 13.5,
-          "endH": 15,
           "label": "Presidio Court 3"
         },
         {
@@ -151,7 +145,7 @@
           "label": "Presidio Court 4"
         }
       ],
-      "ggp": []
+      "ggpError": "courtreserve HTTP 403"
     },
     "2027-01-03": {
       "presidio": [
@@ -216,7 +210,7 @@
           "label": "Presidio Court 4"
         }
       ],
-      "ggp": []
+      "ggpError": "courtreserve HTTP 403"
     },
     "2027-01-04": {},
     "2027-01-05": {
@@ -302,7 +296,7 @@
           "label": "Presidio Court 4"
         }
       ],
-      "ggp": []
+      "ggpError": "courtreserve HTTP 403"
     },
     "2027-01-06": {
       "menlo": []
@@ -390,7 +384,7 @@
           "label": "Presidio Court 4"
         }
       ],
-      "ggp": [],
+      "ggpError": "courtreserve HTTP 403",
       "menlo": []
     }
   }
