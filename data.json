@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2027-01-02T01:50:56.871Z",
+  "fetchedAt": "2027-01-02T08:53:07.801Z",
   "courtsFetchedAt": {
-    "presidio": "2027-01-02T01:50:57.303Z",
-    "ggp": "2027-01-02T01:50:57.525Z",
-    "menlo": "2027-01-02T01:50:59.381Z"
+    "presidio": "2027-01-02T08:53:08.067Z",
+    "ggp": "2027-01-02T08:53:08.232Z",
+    "menlo": "2027-01-02T08:53:12.418Z"
   },
   "days": {
     "2027-01-02": {
@@ -36,16 +36,6 @@
         {
           "startH": 9,
           "endH": 10.5,
-          "label": "Presidio Court 4"
-        },
-        {
-          "startH": 12,
-          "endH": 13.5,
-          "label": "Presidio Court 4"
-        },
-        {
-          "startH": 15,
-          "endH": 16.5,
           "label": "Presidio Court 4"
         },
         {
